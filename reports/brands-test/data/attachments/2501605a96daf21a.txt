@@ -1,0 +1,54 @@
+🧾 **Brand Count Comparison Summary**
+
+✅ Alias → Expected: 21, Actual: 21
+✅ Asplund → Expected: 7, Actual: 7
+✅ Astep → Expected: 1, Actual: 1
+✅ B-Line → Expected: 2, Actual: 2
+✅ Baltensweiler → Expected: 2, Actual: 2
+✅ BiancoBianco → Expected: 1, Actual: 1
+✅ Ceccotti Collezioni → Expected: 11, Actual: 11
+✅ Codiceicona → Expected: 2, Actual: 2
+✅ Dade Design → Expected: 9, Actual: 9
+✅ Dante – Goods and Bads → Expected: 13, Actual: 13
+✅ Davide Groppi → Expected: 8, Actual: 8
+✅ Desalto → Expected: 5, Actual: 5
+✅ Eero Aarnio Originals → Expected: 2, Actual: 2
+✅ Embru → Expected: 115, Actual: 115
+✅ Etel → Expected: 5, Actual: 5
+✅ Form & Refine → Expected: 2, Actual: 2
+✅ Formagenda → Expected: 13, Actual: 13
+✅ Gemla → Expected: 1, Actual: 1
+✅ Girsberger → Expected: 108, Actual: 108
+✅ Grythyttan Stålmöbler → Expected: 30, Actual: 30
+✅ Hans K → Expected: 1, Actual: 1
+✅ HEM → Expected: 26, Actual: 26
+✅ Holder → Expected: 1, Actual: 1
+✅ Il Pezzo Mancante → Expected: 1, Actual: 1
+✅ inno → Expected: 36, Actual: 36
+✅ Kalmar → Expected: 7, Actual: 7
+✅ Licht im Raum → Expected: 2, Actual: 2
+✅ Midgard → Expected: 1, Actual: 1
+✅ molo → Expected: 16, Actual: 16
+✅ Müller Möbelwerkstätten → Expected: 10, Actual: 10
+✅ Neutra → Expected: 1, Actual: 1
+✅ Nikari → Expected: 61, Actual: 61
+✅ Nurt → Expected: 1, Actual: 1
+✅ Please Wait to be Seated → Expected: 6, Actual: 6
+✅ Poltrona Frau → Expected: 29, Actual: 29
+✅ Raawii → Expected: 1, Actual: 1
+✅ Röthlisberger Kollektion → Expected: 9, Actual: 9
+✅ Secto Design → Expected: 1, Actual: 1
+✅ serien.lighting → Expected: 4, Actual: 4
+✅ Stolab → Expected: 8, Actual: 8
+✅ String Furniture → Expected: 7, Actual: 7
+✅ Tecta → Expected: 9, Actual: 9
+✅ Time & Style → Expected: 4, Actual: 4
+✅ Tokio. → Expected: 11, Actual: 11
+✅ Tunto → Expected: 6, Actual: 6
+✅ USM → Expected: 39, Actual: 39
+✅ Vaarnii → Expected: 26, Actual: 26
+✅ Wilkhahn → Expected: 29, Actual: 29
+✅ Woodnotes → Expected: 1, Actual: 1
+✅ Zeitraum → Expected: 17, Actual: 17
+
+🎯 **Total Brands Verified:** 50

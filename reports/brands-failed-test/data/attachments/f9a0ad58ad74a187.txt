@@ -1,0 +1,1 @@
+Grythyttan Stålmöbler → Expected: 30 | Actual: 30

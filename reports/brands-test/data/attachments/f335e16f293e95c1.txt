@@ -1,0 +1,1 @@
+Please Wait to be Seated → Expected: 6 | Actual: 6

@@ -1,0 +1,1 @@
+{"67db483aa2970257d22dda120e42b2ca":{"statistic":{"failed":1,"broken":0,"skipped":0,"passed":0,"unknown":0,"total":1},"items":[{"uid":"3cb59a3e9b04e62a","status":"failed","statusDetails":"The following asserts failed:\n\tCount mismatch for brand: Alias expected [22] but found [21]","time":{"start":1763355290363,"stop":1763356614401,"duration":1324038}}]}}

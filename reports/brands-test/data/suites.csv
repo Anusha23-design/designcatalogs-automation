@@ -1,0 +1,2 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"Scrolls through all brands till Z, compares catalog count with Excel data, logs results in Allure, and continues even on mismatch.","1206562","Verify all brand counts from A to Z","DesignCatalogs Test Suite","2025-11-17","passed","2025-11-17","tests.AllBrandsTest","UI and Functional Tests","tests.AllBrandsTest","verifyAllBrandsTillZ"

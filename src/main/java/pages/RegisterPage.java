@@ -71,6 +71,8 @@ public class RegisterPage extends BasePage {
         js.executeScript("arguments[0].click();", loginBtn);
     }
 
+
+
     @Step("Verify profile link with 'Karthik' is visible")
     public boolean isProfileVisible() {
         WebElement profile = wait.until(ExpectedConditions.visibilityOfElementLocated(profileLink));

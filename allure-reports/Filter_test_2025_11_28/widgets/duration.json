@@ -1,0 +1,1 @@
+[{"uid":"5810f4a794c50eec","name":"storeFilteredCatalogsInExcel","time":{"start":1764302468312,"stop":1764302483671,"duration":15359},"status":"passed","severity":"normal"},{"uid":"513760934540ba3b","name":"openAndClickFilters","time":{"start":1764302431049,"stop":1764302463258,"duration":32209},"status":"passed","severity":"normal"}]

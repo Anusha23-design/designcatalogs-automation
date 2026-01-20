@@ -3,13 +3,17 @@
 <suite name="DesignCatalogs Test Suite">
 
     <test name="UI and Functional Tests">
+<!--        <parameter name="sheetName" value="Run_2025_11_21" />-->
         <classes>
             <!-- Include all classes dynamically from tests package -->
 <!--            <class name="tests.RegisterLinkTestsNew"/>-->
-<!--            <class name="tests.HomePageTestsNew"/>-->
-<!--            <class name="tests.CatalogPageTestsNew"/>-->
-           <class name="tests.AllBrandsTest"/>
-
+            <class name="tests.HomePageTests"/>
+            <class name="tests.CatalogPageTestsNew"/>
+            <class name="tests.FilterTest"/>
+            <class name="tests.CatalogSearchTest"/>
+<!--           <class name="tests.AllBrandsTest"/>-->
+<!--            <class name="tests.Dealers_desalto"/>-->
+<!--            <class name="tests.DealersButtonVerificationTest"/>-->
             <!-- Add future test classes here -->
         </classes>
     </test>

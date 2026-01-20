@@ -27,6 +27,9 @@ public class BaseTest {
         registerPage.enterEmail("karthik.dhanya@designheroes.com");
         registerPage.enterPassword("Aritha@123");
         registerPage.clickLoginButton();
+        // ⭐ IMPORTANT FIX ⭐
+        driver.navigate().to("https://designcatalogs.com/en/");
+        Thread.sleep(1500);
 
         System.out.println("✅ Logged in successfully — session ready for all tests.");
     }

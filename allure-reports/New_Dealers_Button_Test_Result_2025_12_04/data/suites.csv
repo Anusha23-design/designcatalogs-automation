@@ -1,0 +1,2 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"","912854","testBrandDirectURLFlow","Surefire suite","2025-12-04","passed","2025-12-04","tests.Daily_OfficialDealers_Button_Test","Surefire test","tests.Daily_OfficialDealers_Button_Test","testBrandDirectURLFlow"
